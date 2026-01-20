@@ -1,0 +1,20 @@
+sample_0000.wav|hello world
+sample_0001.wav|welcome to text to speech
+sample_0002.wav|this is a test
+sample_0003.wav|pytorch is awesome
+sample_0004.wav|machine learning rocks
+sample_0005.wav|neural networks are powerful
+sample_0006.wav|deep learning is cool
+sample_0007.wav|artificial intelligence
+sample_0008.wav|computer vision
+sample_0009.wav|natural language processing
+sample_0010.wav|hello world
+sample_0011.wav|welcome to text to speech
+sample_0012.wav|this is a test
+sample_0013.wav|pytorch is awesome
+sample_0014.wav|machine learning rocks
+sample_0015.wav|neural networks are powerful
+sample_0016.wav|deep learning is cool
+sample_0017.wav|artificial intelligence
+sample_0018.wav|computer vision
+sample_0019.wav|natural language processing
